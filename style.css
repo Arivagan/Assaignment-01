@@ -137,3 +137,113 @@ a:focus-visible {
     display: block;
     color: var(--color-accent);
 }
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 0.88fr 1.12fr;
+    min-height: 370px;
+    margin-top: 12px;
+    background: linear-gradient(110deg, #efebe6 0%, #f0ece7 48%, #f0ece7 100%);
+    border-bottom: 1px solid #f4c8a8;
+    overflow: hidden;
+}
+
+.hero-copy {
+    max-width: 440px;
+    padding: 42px 8px 38px 42px;
+}
+
+.hero-lede {
+    max-width: 350px;
+    margin-bottom: 15px;
+    color: var(--color-muted);
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.hero-eyebrow {
+    margin-bottom: 26px;
+    color: var(--color-accent);
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.hero-copy h2 {
+    margin-bottom: 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.hero-finishes {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.finish-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.finish-dot-orange {
+    background-color: var(--color-accent);
+}
+
+.finish-dot-peach {
+    background-color: #f3a477;
+}
+
+.finish-dot-light {
+    background-color: #f8c9ad;
+}
+
+.finish-label {
+    margin-left: 3px;
+    color: var(--color-muted);
+    font-size: 10px;
+}
+
+.hero-description {
+    max-width: 330px;
+    margin-bottom: 20px;
+    color: #6f6963;
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 11px 22px;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.hero-button:hover {
+    background-color: #d96f31;
+}
+
+.hero-image {
+    display: flex;
+    min-height: 370px;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+}
