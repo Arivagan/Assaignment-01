@@ -1092,3 +1092,517 @@ a:focus-visible {
     white-space: nowrap;
     border: 0;
 }
+
+/* Version 8.0: Footer */
+.site-footer {
+    display: flex;
+    max-width: 1200px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin: 0 auto;
+    padding: 18px 32px 24px;
+    border-top: 1px solid #e9e5de;
+    color: #a49b93;
+}
+
+.site-footer p,
+.footer-links a {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.footer-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.footer-links a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+/* Tablet layout */
+@media (max-width: 900px) {
+    .site-header {
+        gap: 16px;
+        padding: 20px 24px;
+    }
+
+    .nav-list {
+        gap: 11px;
+    }
+
+    .main-navigation a,
+    .sign-in-link {
+        font-size: 8px;
+        letter-spacing: 0.8px;
+    }
+
+    .page-content {
+        padding: 18px 24px 28px;
+    }
+
+    .hero-section {
+        min-height: 330px;
+    }
+
+    .hero-copy {
+        padding: 32px 8px 30px 28px;
+    }
+
+    .hero-copy h2 {
+        font-size: 20px;
+    }
+
+    .hero-image {
+        min-height: 330px;
+    }
+
+    .hero-image img {
+        height: 290px;
+    }
+
+    .testimonial blockquote {
+        font-size: 12px;
+    }
+
+    .collections-section {
+        margin-top: 42px;
+    }
+
+    .crafted-section {
+        gap: 22px;
+        padding: 48px 0;
+    }
+
+    .studio-pick {
+        min-height: 310px;
+        padding-right: 4%;
+        padding-left: 4%;
+    }
+
+    .journal-look {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin-top: 42px;
+    }
+
+    .journal-promo,
+    .journal-article {
+        min-height: 245px;
+    }
+
+    .shop-look {
+        display: grid;
+        grid-column: 1 / -1;
+        grid-template-columns: 0.5fr 1fr;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .shop-look > h2 {
+        margin-bottom: 0;
+        text-align: right;
+    }
+
+    .look-card {
+        width: 100%;
+        max-width: 480px;
+    }
+
+    .studio-newsletter {
+        gap: 24px;
+        padding: 38px 0 30px;
+    }
+
+    .newsletter-card {
+        grid-template-columns: minmax(0, 1fr) 60px;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .site-footer {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+}
+
+/* Small tablet and large phone layout */
+@media (max-width: 680px) {
+    .site-header {
+        grid-template-columns: minmax(0, 1fr) auto;
+        row-gap: 14px;
+        padding: 16px 20px;
+    }
+
+    .header-actions {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .main-navigation {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 10px 16px;
+    }
+
+    .page-content {
+        padding: 16px 20px 24px;
+    }
+
+    .page-intro h1 {
+        font-size: clamp(24px, 5vw, 32px);
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .hero-copy {
+        max-width: none;
+        padding: 26px 28px 12px;
+    }
+
+    .hero-image {
+        min-height: 250px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .stats-testimonial {
+        grid-template-columns: 0.85fr 1.15fr;
+    }
+
+    .stats {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .testimonial {
+        gap: 10px;
+        padding: 16px;
+    }
+
+    .testimonial-arrows {
+        gap: 4px;
+    }
+
+    .testimonial-arrow {
+        width: 22px;
+        height: 22px;
+    }
+
+    .collections-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin-top: 32px;
+    }
+
+    .collection-image,
+    .ritual-card {
+        min-height: 230px;
+    }
+
+    .fresh-picks {
+        grid-column: 1 / -1;
+        min-height: 240px;
+    }
+
+    .crafted-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 40px 0;
+    }
+
+    .studio-pick {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        min-height: 300px;
+        padding: 20px;
+    }
+
+    .product-gallery {
+        min-height: 230px;
+    }
+
+    .gallery-bowl {
+        height: 180px;
+    }
+
+    .gallery-vase {
+        height: 145px;
+    }
+
+    .journal-look {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        margin-top: 38px;
+    }
+
+    .journal-promo,
+    .journal-article {
+        min-height: 260px;
+        padding: 24px;
+    }
+
+    .shop-look {
+        grid-template-columns: 0.45fr 1fr;
+        padding: 22px;
+    }
+
+    .studio-newsletter {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 34px 0 28px;
+    }
+
+    .newsletter-card {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .site-footer {
+        padding: 18px 20px 22px;
+    }
+}
+
+/* Phone layout */
+@media (max-width: 480px) {
+    .site-header {
+        gap: 12px;
+        padding: 14px 16px;
+    }
+
+    .brand-mark {
+        width: 30px;
+        height: 29px;
+    }
+
+    .brand-name {
+        font-size: 7px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .main-navigation a,
+    .sign-in-link {
+        font-size: 8px;
+        letter-spacing: 0.6px;
+    }
+
+    .bag-link {
+        gap: 4px;
+        padding: 6px 8px;
+        font-size: 8px;
+    }
+
+    .nav-list {
+        gap: 9px 13px;
+    }
+
+    .page-content {
+        padding: 12px 16px 20px;
+    }
+
+    .page-intro {
+        padding: 8px 0 14px;
+    }
+
+    .page-intro h1 {
+        font-size: clamp(21px, 7vw, 28px);
+        letter-spacing: 1.2px;
+    }
+
+    .hero-copy {
+        padding: 22px 18px 10px;
+    }
+
+    .hero-lede,
+    .hero-description {
+        font-size: 10px;
+    }
+
+    .hero-eyebrow {
+        margin-bottom: 18px;
+    }
+
+    .hero-copy h2 {
+        font-size: 18px;
+    }
+
+    .hero-image {
+        min-height: 210px;
+    }
+
+    .hero-image img {
+        height: 220px;
+    }
+
+    .stats-testimonial {
+        grid-template-columns: 1fr;
+    }
+
+    .stats {
+        min-height: 72px;
+    }
+
+    .stat-item strong {
+        font-size: 22px;
+    }
+
+    .testimonial {
+        min-height: 96px;
+    }
+
+    .quote-mark {
+        font-size: 32px;
+    }
+
+    .testimonial blockquote {
+        font-size: 11px;
+    }
+
+    .collections-section {
+        grid-template-columns: 1fr;
+        margin-top: 28px;
+    }
+
+    .collection-image {
+        min-height: 210px;
+    }
+
+    .ritual-card {
+        min-height: 220px;
+    }
+
+    .fresh-picks {
+        min-height: 230px;
+    }
+
+    .crafted-section {
+        padding: 32px 0;
+    }
+
+    .feature-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        min-height: 88px;
+    }
+
+    .studio-pick {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        min-height: 0;
+        padding: 18px 14px;
+    }
+
+    .product-gallery {
+        min-height: 205px;
+    }
+
+    .gallery-bowl {
+        height: 160px;
+    }
+
+    .gallery-vase {
+        height: 130px;
+    }
+
+    .product-card {
+        padding: 18px 42px 18px 18px;
+    }
+
+    .product-card h2 {
+        font-size: 18px;
+    }
+
+    .product-card > img {
+        height: 95px;
+    }
+
+    .swatches {
+        top: 58px;
+        right: 12px;
+    }
+
+    .journal-look {
+        grid-template-columns: 1fr;
+        margin-top: 30px;
+    }
+
+    .journal-promo,
+    .journal-article,
+    .shop-look {
+        min-height: 0;
+        padding: 22px;
+    }
+
+    .journal-promo h2 {
+        font-size: 19px;
+    }
+
+    .shop-look {
+        display: block;
+    }
+
+    .shop-look > h2 {
+        margin-bottom: 14px;
+        text-align: center;
+    }
+
+    .studio-newsletter {
+        gap: 18px;
+        padding: 28px 0 22px;
+    }
+
+    .studio-info h2 {
+        font-size: 17px;
+    }
+
+    .newsletter-card {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    .newsletter-sprig {
+        display: none;
+    }
+
+    .newsletter-copy h2 {
+        font-size: 14px;
+    }
+
+    .newsletter-form button {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 18px 16px 22px;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+}
