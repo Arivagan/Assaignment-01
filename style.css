@@ -516,3 +516,250 @@ a:focus-visible {
     background-color: #ffffff;
     color: #ed7429;
 }
+
+/* Version 6.0: Crafted slowly and feature cards */
+.crafted-section {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 35px;
+    padding: 62px 0;
+}
+
+.crafted-copy h2 {
+    margin-bottom: 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.45;
+    text-transform: uppercase;
+}
+
+.crafted-copy h2 span {
+    color: var(--color-accent);
+}
+
+.crafted-copy > p:not(.crafted-signature) {
+    max-width: 300px;
+    color: var(--color-muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.crafted-signature {
+    display: block;
+    margin-top: 12px;
+    color: var(--color-muted);
+    font-size: 10px;
+    font-style: italic;
+}
+
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.feature-card {
+    display: flex;
+    min-height: 115px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    border: 1px solid #e9e5de;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.feature-card-highlighted {
+    border-color: #f1c9a9;
+    box-shadow: 0 7px 22px rgba(150, 110, 75, 0.1);
+}
+
+.feature-label {
+    color: var(--color-muted);
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.feature-card strong {
+    margin: 4px 0;
+    color: #ed7429;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    font-weight: 400;
+}
+
+.feature-card small {
+    color: var(--color-muted);
+    font-size: 8px;
+}
+
+/* Version 6.0: Studio pick product card */
+.studio-pick {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    min-height: 340px;
+    padding: 28px 7%;
+    background-color: #eef1f3;
+}
+
+.product-gallery {
+    position: relative;
+    display: flex;
+    min-height: 270px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.product-gallery img {
+    display: block;
+    object-fit: contain;
+}
+
+.gallery-bowl {
+    width: 54%;
+    height: 210px;
+}
+
+.gallery-vase {
+    width: 29%;
+    height: 165px;
+}
+
+.tiny-label {
+    position: absolute;
+    z-index: 1;
+    padding: 2px 8px;
+    background-color: #ffffff;
+    color: var(--color-muted);
+    font-size: 8px;
+    text-transform: uppercase;
+}
+
+.label-new {
+    top: 5px;
+    left: 0;
+}
+
+.label-price {
+    top: 5px;
+    right: 10px;
+}
+
+.product-card {
+    position: relative;
+    width: min(100%, 360px);
+    justify-self: center;
+    padding: 22px 28px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 35px rgba(80, 75, 65, 0.08);
+}
+
+.product-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product-eyebrow {
+    color: #ed7429;
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.rating {
+    color: #ed7429;
+    font-size: 9px;
+}
+
+.product-card h2 {
+    margin: 7px 0 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.product-card > img {
+    display: block;
+    width: 100%;
+    height: 115px;
+    object-fit: contain;
+}
+
+.product-card > p {
+    max-width: 240px;
+    margin: 12px 0;
+    color: var(--color-muted);
+    font-size: 9px;
+    line-height: 1.6;
+}
+
+.product-bottom {
+    display: flex;
+    gap: 8px;
+}
+
+.product-button {
+    display: inline-flex;
+    min-height: 30px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 12px;
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.product-button-light {
+    background-color: #f8e9dd;
+    color: #ed7429;
+}
+
+.product-button-orange {
+    background-color: var(--color-accent);
+    color: #ffffff;
+}
+
+.swatches {
+    position: absolute;
+    top: 65px;
+    right: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.swatches span {
+    width: 13px;
+    height: 13px;
+    border: 1px solid #eeeeee;
+}
+
+.swatch-peach {
+    background-color: #f5c5a7;
+}
+
+.swatch-pink {
+    background-color: #e9b8a9;
+}
+
+.swatch-sage {
+    background-color: #dfe9e3;
+}
+
+.swatch-cream {
+    background-color: #eeeae1;
+}
+
+.swatch-orange {
+    background-color: #f3a06b;
+}
