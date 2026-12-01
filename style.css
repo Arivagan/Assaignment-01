@@ -1606,3 +1606,15 @@ a:focus-visible {
         gap: 14px;
     }
 }
+
+/* Keep the full navigation on one row on very narrow phones */
+@media (max-width: 360px) {
+    .nav-list {
+        gap: 8px;
+    }
+
+    .main-navigation a {
+        font-size: 7px;
+        letter-spacing: 0.35px;
+    }
+}
