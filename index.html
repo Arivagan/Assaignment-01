@@ -156,7 +156,7 @@
             </div>
         </section>
 
-        <section class="crafted-section" aria-labelledby="crafted-title">
+        <section id="about" class="crafted-section" aria-labelledby="crafted-title">
             <div class="crafted-copy">
                 <h2 id="crafted-title">Crafted Slowly,<br><span>Delivered Warmly.</span></h2>
                 <p>
@@ -222,6 +222,85 @@
                     <span class="swatch-orange" aria-hidden="true"></span>
                 </div>
             </article>
+        </section>
+
+        <section id="journal" class="journal-look" aria-label="Journal and shop the look">
+            <div class="journal-promo">
+                <h2>Designing for<br>Stillness</h2>
+                <p>
+                    Our journal explores the small details that make a home feel restful —
+                    natural light, honest materials and the colour of ripe fruit.
+                </p>
+                <div class="journal-links">
+                    <a href="#journal-story">Read the journal</a>
+                    <a href="#shop-look">Styling guide</a>
+                </div>
+            </div>
+
+            <article id="journal-story" class="journal-article">
+                <p class="journal-meta">Journal · 05 min</p>
+                <h2>Five ways to style <span>Citrus tones</span></h2>
+                <p class="journal-description">
+                    Warm oranges pair beautifully with chalky whites and soft greys. Start
+                    with one hero object and build around it.
+                </p>
+                <h3>Inside</h3>
+                <ul>
+                    <li>Choosing a focal piece</li>
+                    <li>Layering texture with dried stems</li>
+                    <li>Balancing warm and cool</li>
+                </ul>
+            </article>
+
+            <aside id="shop-look" class="shop-look" aria-labelledby="shop-look-title">
+                <h2 id="shop-look-title">Shop the look</h2>
+                <div class="look-card">
+                    <p class="look-name">Morning Set</p>
+                    <span class="look-price">$96</span>
+                    <img src="assets/morning-look.png"
+                         alt="A styled morning set with a candle, orange and citrus slice.">
+                </div>
+            </aside>
+        </section>
+
+        <section id="contact" class="studio-newsletter"
+                 aria-label="Visit our studio and sign up for the newsletter">
+            <div id="studio" class="studio-info">
+                <h2>Visit our studio</h2>
+                <p class="studio-hours">Open Thu – Sun · 10am – 6pm</p>
+                <p class="studio-description">
+                    Come by for tea, browse seconds at studio prices, or book a private
+                    pottery session for two.
+                </p>
+                <a class="studio-button" href="#studio">Book a visit</a>
+            </div>
+
+            <div class="newsletter-card">
+                <div class="newsletter-copy">
+                    <p class="newsletter-eyebrow">The Citra Letter</p>
+                    <h2>Seasonal notes, once a month</h2>
+                    <p>New collections, studio stories and 10% off your first order.</p>
+
+                    <form id="newsletter-form" class="newsletter-form"
+                          action="#contact" method="get">
+                        <label class="visually-hidden" for="newsletter-email">
+                            Your email address
+                        </label>
+                        <input id="newsletter-email" name="email" type="email"
+                               placeholder="Your email" autocomplete="email" required>
+                        <button type="submit">Join</button>
+                    </form>
+                </div>
+
+                <div class="newsletter-sprig" aria-hidden="true">
+                    <span class="sprig-stem"></span>
+                    <span class="sprig-leaf sprig-leaf-one"></span>
+                    <span class="sprig-leaf sprig-leaf-two"></span>
+                    <span class="sprig-leaf sprig-leaf-three"></span>
+                    <span class="sprig-leaf sprig-leaf-four"></span>
+                    <span class="sprig-leaf sprig-leaf-five"></span>
+                </div>
+            </div>
         </section>
     </main>
 </body>

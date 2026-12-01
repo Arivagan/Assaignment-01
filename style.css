@@ -763,3 +763,332 @@ a:focus-visible {
 .swatch-orange {
     background-color: #f3a06b;
 }
+
+/* Version 7.0: Journal and Shop the Look */
+.journal-look {
+    display: grid;
+    grid-template-columns: 0.95fr 1.1fr 0.72fr;
+    min-height: 260px;
+    margin-top: 54px;
+}
+
+.journal-promo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    background-color: #ff9a4a;
+    color: #ffffff;
+}
+
+.journal-promo h2 {
+    margin-bottom: 14px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    line-height: 1.35;
+    text-transform: uppercase;
+}
+
+.journal-promo > p {
+    max-width: 340px;
+    margin-bottom: 18px;
+    font-size: 10px;
+    line-height: 1.75;
+}
+
+.journal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.journal-links a {
+    padding-bottom: 4px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.8);
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.journal-article {
+    padding: 28px 30px;
+    background-color: #ffffff;
+}
+
+.journal-meta {
+    margin-bottom: 11px;
+    color: #8a827a;
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.journal-article h2 {
+    margin-bottom: 12px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.journal-article h2 span {
+    color: var(--color-accent);
+}
+
+.journal-description,
+.journal-article li {
+    color: var(--color-muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.journal-article h3 {
+    margin: 14px 0 6px;
+    font-size: 8px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+}
+
+.journal-article ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.journal-article li::before {
+    content: "— ";
+}
+
+.shop-look {
+    padding: 28px 22px;
+    background-color: #eef1f3;
+}
+
+.shop-look > h2 {
+    margin-bottom: 16px;
+    color: var(--color-accent);
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 1.8px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.look-card {
+    position: relative;
+    padding: 14px;
+    background-color: #ffffff;
+}
+
+.look-name {
+    margin-bottom: 12px;
+    color: var(--color-muted);
+    font-size: 8px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.look-price {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 5px 9px;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.look-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Version 7.0: Studio visit and newsletter form */
+.studio-newsletter {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 48px;
+    padding: 48px 0 36px;
+}
+
+.studio-info {
+    padding: 12px 0;
+}
+
+.studio-info h2 {
+    margin-bottom: 7px;
+    color: var(--color-accent);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 400;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.studio-hours {
+    margin-bottom: 17px;
+    color: #9a9189;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.studio-description {
+    max-width: 360px;
+    margin-bottom: 17px;
+    color: var(--color-muted);
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.studio-button {
+    display: inline-block;
+    padding: 11px 22px;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.newsletter-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 76px;
+    align-items: center;
+    gap: 18px;
+    min-height: 170px;
+    padding: 24px;
+    background-color: #eef1f3;
+}
+
+.newsletter-eyebrow {
+    margin-bottom: 8px;
+    color: var(--color-accent);
+    font-size: 8px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.newsletter-copy h2 {
+    margin-bottom: 9px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.newsletter-copy > p:last-of-type {
+    color: var(--color-muted);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin-top: 14px;
+}
+
+.newsletter-form input {
+    min-width: 0;
+    padding: 9px 11px;
+    border: 1px solid #e9e5de;
+    border-right: 0;
+    background-color: #ffffff;
+    color: var(--color-ink);
+    font: inherit;
+    font-size: 9px;
+}
+
+.newsletter-form input::placeholder {
+    color: #a49b93;
+}
+
+.newsletter-form button {
+    padding: 0 15px;
+    border: 0;
+    background-color: var(--color-accent);
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.newsletter-sprig {
+    position: relative;
+    width: 76px;
+    height: 122px;
+}
+
+.sprig-stem {
+    position: absolute;
+    bottom: 7px;
+    left: 38px;
+    width: 1px;
+    height: 100px;
+    background-color: var(--color-accent);
+    transform: rotate(-4deg);
+}
+
+.sprig-leaf {
+    position: absolute;
+    width: 12px;
+    height: 24px;
+    border: 1px solid var(--color-accent);
+    border-radius: 100% 0;
+}
+
+.sprig-leaf-one {
+    top: 48px;
+    left: 20px;
+    transform: rotate(-45deg);
+}
+
+.sprig-leaf-two {
+    top: 38px;
+    left: 43px;
+    transform: rotate(45deg);
+}
+
+.sprig-leaf-three {
+    top: 70px;
+    left: 14px;
+    transform: rotate(-45deg);
+}
+
+.sprig-leaf-four {
+    top: 64px;
+    left: 46px;
+    transform: rotate(45deg);
+}
+
+.sprig-leaf-five {
+    top: 16px;
+    left: 38px;
+    transform: rotate(5deg);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
