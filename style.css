@@ -52,6 +52,10 @@ body {
     line-height: 1.4;
 }
 
+.brand-accent {
+    color: var(--color-accent);
+}
+
 .nav-list {
     display: flex;
     align-items: center;
@@ -99,7 +103,11 @@ body {
     background-color: var(--color-accent);
 }
 
-.main-navigation a:hover,
+.main-navigation a:hover {
+    color: #000000;
+    font-weight: 700;
+}
+
 .sign-in-link:hover {
     color: var(--color-accent);
 }
@@ -407,49 +415,17 @@ a:focus-visible {
     display: flex;
     width: 100%;
     justify-content: center;
-    align-items: flex-end;
-    gap: 17px;
-    padding: 15px 8px 10px;
+    padding: 0;
     border-radius: 3px;
     background-color: #ffffff;
 }
 
-.mini-product {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-}
-
-.mini-product small {
-    color: var(--color-muted);
-    font-size: 8px;
-    text-transform: uppercase;
-}
-
-.mini-product-shape {
+.mini-products img {
     display: block;
-}
-
-.mini-cup {
-    width: 18px;
-    height: 24px;
-    border-radius: 3px 3px 5px 5px;
-    background-color: #e8e2dc;
-}
-
-.mini-dish {
-    width: 35px;
-    height: 17px;
-    border-radius: 0 0 18px 18px;
-    background-color: #eee9e2;
-}
-
-.mini-candle {
-    width: 20px;
-    height: 30px;
-    border-radius: 3px;
-    background-color: #efc2a7;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    object-fit: contain;
 }
 
 .pagination-dots {
@@ -604,6 +580,8 @@ a:focus-visible {
     align-items: center;
     min-height: 340px;
     padding: 28px 7%;
+    margin-right: -32px;
+    margin-left: -32px;
     background-color: #eef1f3;
 }
 
@@ -653,11 +631,12 @@ a:focus-visible {
 
 .product-card {
     position: relative;
-    width: min(100%, 360px);
+    width: min(100%, 348px);
     justify-self: center;
-    padding: 22px 28px;
+    padding: 20px 71px 18px 18px;
+    border-radius: 8px;
     background-color: #ffffff;
-    box-shadow: 0 12px 35px rgba(80, 75, 65, 0.08);
+    box-shadow: 0 12px 35px rgba(80, 75, 65, 0.12);
 }
 
 .product-topline {
@@ -681,7 +660,7 @@ a:focus-visible {
 .product-card h2 {
     margin: 7px 0 10px;
     font-family: Georgia, "Times New Roman", serif;
-    font-size: 20px;
+    font-size: 17px;
     font-weight: 400;
     text-transform: uppercase;
 }
@@ -689,7 +668,7 @@ a:focus-visible {
 .product-card > img {
     display: block;
     width: 100%;
-    height: 115px;
+    height: 106px;
     object-fit: contain;
 }
 
@@ -703,12 +682,13 @@ a:focus-visible {
 
 .product-bottom {
     display: flex;
+    justify-content: space-between;
     gap: 8px;
 }
 
 .product-button {
     display: inline-flex;
-    min-height: 30px;
+    min-height: 26px;
     align-items: center;
     justify-content: center;
     padding: 0 12px;
@@ -731,37 +711,44 @@ a:focus-visible {
 
 .swatches {
     position: absolute;
-    top: 65px;
-    right: 10px;
+    top: 18px;
+    right: 18px;
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    align-items: center;
+    gap: 8px;
+    width: 38px;
+    height: 234px;
+    padding: 9px 6px;
+    border: 1px solid #e4e8eb;
+    border-radius: 5px;
+    background-color: #ffffff;
 }
 
 .swatches span {
-    width: 13px;
-    height: 13px;
-    border: 1px solid #eeeeee;
+    width: 25px;
+    height: 25px;
+    border-radius: 4px;
 }
 
 .swatch-peach {
-    background-color: #f5c5a7;
+    background-color: #ffe3d0;
 }
 
 .swatch-pink {
-    background-color: #e9b8a9;
+    background-color: #f8cfb9;
 }
 
 .swatch-sage {
-    background-color: #dfe9e3;
+    background-color: #edf1f2;
 }
 
 .swatch-cream {
-    background-color: #eeeae1;
+    background-color: #f0ece7;
 }
 
 .swatch-orange {
-    background-color: #f3a06b;
+    background-color: #ffc99f;
 }
 
 /* Version 7.0: Journal and Shop the Look */
@@ -770,6 +757,8 @@ a:focus-visible {
     grid-template-columns: 0.95fr 1.1fr 0.72fr;
     min-height: 260px;
     margin-top: 54px;
+    margin-right: -32px;
+    margin-left: -32px;
 }
 
 .journal-promo {
@@ -1029,57 +1018,10 @@ a:focus-visible {
 }
 
 .newsletter-sprig {
-    position: relative;
+    display: block;
     width: 76px;
-    height: 122px;
-}
-
-.sprig-stem {
-    position: absolute;
-    bottom: 7px;
-    left: 38px;
-    width: 1px;
-    height: 100px;
-    background-color: var(--color-accent);
-    transform: rotate(-4deg);
-}
-
-.sprig-leaf {
-    position: absolute;
-    width: 12px;
-    height: 24px;
-    border: 1px solid var(--color-accent);
-    border-radius: 100% 0;
-}
-
-.sprig-leaf-one {
-    top: 48px;
-    left: 20px;
-    transform: rotate(-45deg);
-}
-
-.sprig-leaf-two {
-    top: 38px;
-    left: 43px;
-    transform: rotate(45deg);
-}
-
-.sprig-leaf-three {
-    top: 70px;
-    left: 14px;
-    transform: rotate(-45deg);
-}
-
-.sprig-leaf-four {
-    top: 64px;
-    left: 46px;
-    transform: rotate(45deg);
-}
-
-.sprig-leaf-five {
-    top: 16px;
-    left: 38px;
-    transform: rotate(5deg);
+    height: auto;
+    object-fit: contain;
 }
 
 .visually-hidden {
@@ -1186,11 +1128,15 @@ a:focus-visible {
         min-height: 310px;
         padding-right: 4%;
         padding-left: 4%;
+        margin-right: -24px;
+        margin-left: -24px;
     }
 
     .journal-look {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         margin-top: 42px;
+        margin-right: -24px;
+        margin-left: -24px;
     }
 
     .journal-promo,
@@ -1331,6 +1277,8 @@ a:focus-visible {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         min-height: 300px;
         padding: 20px;
+        margin-right: -20px;
+        margin-left: -20px;
     }
 
     .product-gallery {
@@ -1348,6 +1296,8 @@ a:focus-visible {
     .journal-look {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         margin-top: 38px;
+        margin-right: -20px;
+        margin-left: -20px;
     }
 
     .journal-promo,
@@ -1509,6 +1459,8 @@ a:focus-visible {
         gap: 10px;
         min-height: 0;
         padding: 18px 14px;
+        margin-right: -16px;
+        margin-left: -16px;
     }
 
     .product-gallery {
@@ -1524,11 +1476,12 @@ a:focus-visible {
     }
 
     .product-card {
-        padding: 18px 42px 18px 18px;
+        padding: 18px 60px 18px 18px;
+        border-radius: 8px;
     }
 
     .product-card h2 {
-        font-size: 18px;
+        font-size: 16px;
     }
 
     .product-card > img {
@@ -1536,20 +1489,35 @@ a:focus-visible {
     }
 
     .swatches {
-        top: 58px;
-        right: 12px;
+        top: 14px;
+        right: 10px;
+        width: 38px;
+        height: 210px;
+        gap: 7px;
+        padding: 8px 5px;
+    }
+
+    .swatches span {
+        width: 23px;
+        height: 23px;
     }
 
     .journal-look {
         grid-template-columns: 1fr;
         margin-top: 30px;
+        margin-right: -16px;
+        margin-left: -16px;
     }
 
     .journal-promo,
-    .journal-article,
-    .shop-look {
+    .journal-article {
         min-height: 0;
         padding: 22px;
+    }
+
+    .shop-look {
+        min-height: 214px;
+        padding: 16px 18px 18px;
     }
 
     .journal-promo h2 {
@@ -1575,12 +1543,20 @@ a:focus-visible {
     }
 
     .newsletter-card {
+        position: relative;
         grid-template-columns: 1fr;
         padding: 18px;
     }
 
+    .newsletter-copy {
+        padding-right: 48px;
+    }
+
     .newsletter-sprig {
-        display: none;
+        position: absolute;
+        top: 14px;
+        right: 10px;
+        width: 40px;
     }
 
     .newsletter-copy h2 {
